@@ -1,0 +1,388 @@
+body {
+    display: block;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Header */
+#main-head {
+    display: flex;
+    background: #dafe9b;
+    border-bottom: solid #858585;
+    justify-content: center;
+    gap: 20px;
+}
+
+#header {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+
+#role {
+    margin: 23px 0;
+    padding: 0 5px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+}
+
+#role:hover {
+    background-color: rgb(255, 217, 168);
+}
+
+/* Navigation */
+#main-nav {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+#main-nav a {
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #131313;
+}
+
+#main-nav a:hover {
+    border: solid #4c4d4c;
+    border-width: 1.5px;
+    background-color: #aafbe8;
+    color: #4a4b4a;
+}
+
+#main-nav a:active {
+    color: #131313;
+    background-color: #cdfcf1;
+}
+
+/* Main Body */
+#main-body h1 {
+    font-size: 80px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #eecdfc;
+    margin: 90px 50px;
+    border-radius: 10px;
+    border: solid #d26aff;
+    padding: 50px;
+}
+
+/* Dashboard */
+#dashboard {
+    display: none;
+    margin: 40px;
+}
+
+#dashboard div {
+    margin: 20px;
+    padding: 13px;
+    font-size: 17px;
+    font-weight: bold;
+    width: 70%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 1);
+}
+
+#dashboard div:first-child {
+    border-radius: 5px;
+    background-color: #fcfdd6;
+    border: solid #131313 1px;
+}
+
+#balance {
+    text-decoration: underline;
+}
+
+#dashboard div:nth-child(2) {
+    border-radius: 5px;
+    background-color: #d6fdd6;
+    border: solid #131313 1px;
+}
+
+#income {
+    text-decoration: underline;
+}
+
+#dashboard div:nth-child(3) {
+    border-radius: 5px;
+    background-color: #fdd6d6;
+    border: solid #131313 1px;
+}
+
+#expense {
+    text-decoration: underline;
+}
+
+#insight {
+    border-radius: 5px;
+    background-color: #efd3fa;
+    border: solid #131313 1px;
+}
+
+#high-category {
+    font-style: oblique;
+    text-decoration: underline;
+}
+
+canvas {
+    margin-top: 30px;
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+}
+
+/* Transaction */
+#transaction {
+    display: none;
+    margin: 30px;
+}
+
+#filter {
+    margin: 40px 0;
+    justify-items: end;
+    font-size: 17px;
+}
+
+#by-category {
+    margin: 0 10px 15px 0;
+}
+
+#search {
+    background-color: #f5e1fe;
+}
+
+#search:hover {
+    background-color: rgb(238, 193, 250);
+}
+
+#search:active {
+    color: #d688f7;
+    background-color: #616161;
+}
+
+#by-type {
+    width: 45%;
+}
+
+#add {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+    display: none;
+}
+
+#add div {
+    margin-left: 35px;
+}
+
+#submit,
+#sub {
+    margin: 30px 0;
+    margin-top: 15px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #d6fdd6;
+}
+
+#submit:hover,
+#sub:hover {
+    background-color: #89fb89;
+}
+
+#submit:active,
+#sub:active {
+    color: #89fb89;
+    background-color: #616161;
+}
+
+#exit {
+    margin: 30px;
+    margin-top: 15px;
+    padding: 0 15px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #fdd6d6;
+}
+
+#exit:hover {
+    background-color: #fb8383;
+}
+
+#exit:active {
+    color: #fb8383;
+    background-color: #616161;
+}
+
+#refresh {
+    margin: 30px;
+    margin-top: 15px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: #fcfdd6;
+}
+
+#refresh:hover {
+    background-color: #f7fb89;
+}
+
+#refresh:active {
+    color: #f7fb89;
+    background-color: #616161;
+}
+
+#table-head {
+    font-size: 20px;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 4fr));
+}
+
+#table-head li {
+    color: #f2f2f2;
+    background-color: #575757;
+    justify-items: center;
+    padding: 5px 38px;
+}
+
+#table-row {
+    font-size: 16px;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 4fr));
+}
+
+li {
+    border: solid #131313 1px;
+    margin: 3px 3px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.del {
+    border: solid #131313 1px;
+    margin: 3px 3px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #fdd6d6;
+}
+
+.del:hover {
+    background-color: #fb8383;
+}
+
+.del:active {
+    color: #fb8383;
+    background-color: #616161;
+}
+
+#login {
+    margin: 20%;
+    padding: 0 5%;
+    border-radius: 5px;
+    border: solid #858585;
+    max-width: 400px;
+    display: none;
+}
+
+#login h3 {
+    display: grid;
+    padding: 0;
+    font-size: 25px;
+    justify-items: center;
+}
+
+#login div {
+    margin: 13px 0;
+}
+
+/* Footer */
+footer {
+    background: #f2f2f2;
+    color: #616161;
+    font-size: 14px;
+    padding: 10px 20px;
+    margin-bottom: 0;
+    align-items: center;
+}
+
+/* Media Quries */
+@media (max-width : 600px) {
+    #main-head {
+        padding: 0 10px;
+    }
+
+    #role {
+        height: 35px;
+    }
+
+    #main-body h1 {
+        margin: 40px 10px;
+        padding: 20px;
+        font-size: 45px;
+    }
+
+    #main-nav {
+        flex-direction: column;
+        gap: 10px;
+        width: 80%;
+    }
+
+    #transactions div {
+        margin-bottom: 15px;
+    }
+
+    #table-head {
+        width: 90%;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #table-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #add {
+        grid-template-columns: 1fr;
+    }
+
+    #search {
+        margin-top: 5px;
+    }
+
+    #sub {
+        margin: 15px 0;
+    }
+
+    #exit {
+        margin: 15px 0;
+    }
+
+    #submit {
+        margin: 10px 0 0 10px;
+    }
+
+    #refresh {
+        margin: 10px 0 30px 10px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 200px;
+    }
+}
